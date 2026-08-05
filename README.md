@@ -65,7 +65,6 @@ AnonVote/
 │── README.md
 │── requirements.txt
 │── .gitignore
-└── AnonVote_demo-Recording.mp4
 ```
 
 ## Installation
